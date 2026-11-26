@@ -1,0 +1,9 @@
+[package]
+org = "aiservices"
+name = "abc"
+version = "0.1.0"
+distribution = "2201.14.2"
+title = "ABC"
+
+[build-options]
+sticky = true
